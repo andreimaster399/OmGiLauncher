@@ -3,3 +3,5 @@
 # OmGiLauncher
 
 The open‑source program allows you to run OmGi games without purchasing the game on Steam.
+
+# Coming soon
